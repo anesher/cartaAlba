@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Alba 💚</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary-color: #1a7431; /* Verde Córdoba CF */
+            --secondary-color: #f8f1e5;
+            --accent-color: #d32f2f;
+            --text-color: #333;
+            --light-text: #666;
+            --transition: all 0.3s ease;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: #fefefe;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+        }
+        
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/images/foto1.jpeg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+        }
+        
+        .hero p {
+            font-size: 1.5rem;
+            max-width: 700px;
+            margin-bottom: 40px;
+        }
+        
+        .start-btn {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px 35px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .start-btn:hover {
+            background-color: #145c27;
+            transform: translateY(-3px);
+        }
+        
+        /* Secciones generales */
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: var(--primary-color);
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent-color);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        /* Sección cómo nos conocimos */
+        .meet-section {
+            background-color: var(--secondary-color);
+            border-radius: 10px;
+            padding: 60px;
+            margin-top: -50px;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        }
+        
+        .meet-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .meet-text {
+            font-size: 1.4rem;
+            max-width: 800px;
+            margin-bottom: 30px;
+        }
+        
+        .stadium-img {
+            max-width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            margin-top: 30px;
+        }
+        
+        /* Bloques de carta */
+        .letter-block {
+            margin-bottom: 80px;
+            padding: 40px;
+            border-radius: 10px;
+            background-color: white;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: var(--transition);
+        }
+        
+        .letter-block:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .letter-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+        
+        .letter-img {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        
+        /* Sección de listas */
+        .lists-section {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .list-container {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 40px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+        
+        .list-title {
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .list-item {
+            margin-bottom: 15px;
+            padding-left: 25px;
+            position: relative;
+            font-size: 1.1rem;
+        }
+        
+        .list-item:before {
+            content: '❤️';
+            position: absolute;
+            left: 0;
+        }
+        
+        /* Pregunta final */
+        .final-question {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, var(--primary-color) 0%, #0d421d 100%);
+            color: white;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+        
+        .final-question h2 {
+            font-size: 3.5rem;
+            margin-bottom: 30px;
+        }
+        
+        .final-question p {
+            font-size: 1.5rem;
+            max-width: 800px;
+            margin: 0 auto 50px;
+        }
+        
+        .promise {
+            font-style: italic;
+            font-size: 1.3rem;
+            margin-top: 30px;
+            color: #ffeb3b;
+        }
+        
+        /* Navegación */
+        .nav-dots {
+            position: fixed;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 100;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: rgba(26, 116, 49, 0.4);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        
+        .dot.active {
+            background-color: var(--primary-color);
+            transform: scale(1.3);
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #111;
+            color: white;
+            margin-top: 80px;
+        }
+        
+        .heart {
+            color: var(--accent-color);
+            animation: heartbeat 1.5s infinite;
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            5% { transform: scale(1.1); }
+            10% { transform: scale(1); }
+            15% { transform: scale(1.1); }
+            20% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .letter-block {
+                padding: 25px;
+            }
+            
+            .final-question h2 {
+                font-size: 2.5rem;
+            }
+            
+            .meet-section {
+                padding: 40px 25px;
+            }
+            
+            .nav-dots {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navegación por puntos -->
+    <div class="nav-dots">
+        <div class="dot active" data-section="hero"></div>
+        <div class="dot" data-section="meet"></div>
+        <div class="dot" data-section="letter"></div>
+        <div class="dot" data-section="lists"></div>
+        <div class="dot" data-section="question"></div>
+    </div>
+
+    <!-- Hero / Portada -->
+    <section id="hero" class="hero">
+        <h1>"A veces, lo mejor llega sin buscarlo…"</h1>
+        <p>Alba, esto es para ti 💚</p>
+        <button class="start-btn">👉 Empieza aquí</button>
+    </section>
+
+    <!-- Cómo nos conocimos -->
+    <section id="meet" class="meet-section">
+        <div class="meet-content">
+            <h2 class="section-title">CÓMO NOS CONOCIMOS</h2>
+            <p class="meet-text">Todo empezó en El Arcángel. Dos personas, un equipo, y algo que ninguno esperaba… ⚽💚</p>
+            <img src="assets/images/foto2.jpeg" alt="Estadio de fútbol" class="stadium-img">
+        </div>
+    </section>
+
+    <!-- Carta dividida en bloques -->
+    <section id="letter">
+        <h2 class="section-title">LA CARTA</h2>
+        
+        <!-- Bloque 1 -->
+        <div class="letter-block">
+            <p class="letter-text">Alba,<br><br>No sé exactamente en qué momento empezó todo… pero sí sé que desde que apareciste, algo en mí cambió. Fue sin avisar, sin buscarlo, sin esperarlo. Simplemente pasó. Y a veces lo más bonito empieza así: cuando no lo fuerzas, cuando no lo planeas, cuando solo ocurre.</p>
+        </div>
+        
+        <!-- Bloque 2 -->
+        <div class="letter-block">
+            <p class="letter-text">Hace poco que nos conocemos, pero hay personas que no necesitan tiempo para hacerse importantes. Desde el primer día sentí contigo algo distinto: una tranquilidad rara, una comodidad que no se explica, una sensación de "esto se siente bien" que no depende de nada más. Contigo las conversaciones fluyen, las risas salen solas, y hasta los silencios se sienten cómodos.</p>
+        </div>
+        
+        <!-- Bloque 3 -->
+        <div class="letter-block">
+            <p class="letter-text">Quién me iba a decir que entre gradas, bufandas verdes y partidos del Córdoba CF iba a encontrar a alguien que me despertara esto. El Arcángel no fue solo un estadio aquel día — fue el lugar donde empezó algo que ahora, sin darme cuenta, me importa más de lo que pensaba posible en tan poco tiempo.</p>
+        </div>
+        
+        <!-- Bloque 4 -->
+        <div class="letter-block">
+            <p class="letter-text">Me encanta cómo eres cuando no te das cuenta de que alguien te está mirando. Tu sonrisa natural, tu forma de hablar, cómo te ilusionas con lo que te gusta, cómo haces que cualquier momento sea más ligero solo con estar tú. Hay algo en ti que transmite calma, pero también alegría, y esa combinación no es fácil de encontrar.</p>
+        </div>
+        
+        <!-- Bloque 5 -->
+        <div class="letter-block">
+            <p class="letter-text">No quiero sonar exagerado, pero contigo siento algo muy raro hoy en día: paz. No nervios incómodos, no dudas constantes, no juegos… solo ganas de seguir conociéndote, de escucharte más, de saber qué te hace feliz, qué te preocupa, qué te ilusiona, qué sueñas. Ganas de compartir contigo momentos pequeños que acaban siendo los más grandes.<br><br>Me gusta cómo me siento cuando estoy contigo. Me gusta que me apetezca escribirte sin motivo. Me gusta que sonría al ver tu nombre en el móvil. Me gusta pensar en planes contigo aunque aún no existan. Me gusta imaginar cafés largos, paseos sin rumbo, partidos juntos, risas tontas, conversaciones profundas y silencios cómodos que no necesitan palabras.</p>
+        </div>
+        
+        <!-- Bloque 6 -->
+        <div class="letter-block">
+            <p class="letter-text">No quiero correr, pero tampoco quiero quedarme quieto. No quiero precipitarme, pero tampoco quiero perder la oportunidad de algo bonito por miedo a decir lo que siento. Prefiero ser sincero, incluso aunque me dé vértigo, antes que quedarme con un "y si…".<br><br>Por eso he hecho esto. Porque tú no mereces una pregunta lanzada al aire o un mensaje cualquiera. Mereces algo pensado, algo cuidado, algo que diga claramente lo que siento sin esconderlo detrás de bromas o silencios. Esto no es solo una web — es mi forma de decirte que me importas más de lo que sé expresar cara a cara.</p>
+        </div>
+        
+        <!-- Bloque 7 -->
+        <div class="letter-block">
+            <p class="letter-text">No te prometo nada perfecto, pero sí algo real. Te prometo respeto, sinceridad, risas, apoyo, conversaciones largas, paciencia, detalles pequeños y ganas de cuidarte. Te prometo estar, escucharte y celebrar contigo cada gol, cada logro, cada momento bonito… y acompañarte también en los días menos fáciles.<br><br>Alba, me encantaría que esto no se quedara solo en miradas, mensajes o momentos sueltos. Me encantaría que fuera el comienzo de algo que podamos construir poco a poco, sin presión, sin expectativas, solo con ilusión y ganas de compartir.<br><br>Así que ahora, con el corazón un poco en la mano…</p>
+        </div>
+    </section>
+
+    <!-- Listas -->
+    <section id="lists">
+        <h2 class="section-title">LO QUE ME GUSTA DE TI</h2>
+        <div class="lists-section">
+            <div class="list-container">
+                <h3 class="list-title"><i class="fas fa-heart"></i> Lo que me gusta de ti</h3>
+                <ul>
+                    <li class="list-item">Tu sonrisa natural</li>
+                    <li class="list-item">Tu forma de hablar</li>
+                    <li class="list-item">Cómo te ilusionas</li>
+                    <li class="list-item">Cómo haces todo más fácil</li>
+                    <li class="list-item">Cómo me haces sentir</li>
+                    <li class="list-item">Tu pasión por el Córdoba CF</li>
+                    <li class="list-item">Tu energía positiva</li>
+                </ul>
+            </div>
+            
+            <div class="list-container">
+                <h3 class="list-title"><i class="fas fa-star"></i> Lo que me gustaría vivir contigo</h3>
+                <ul>
+                    <li class="list-item">Cafés largos</li>
+                    <li class="list-item">Paseos sin rumbo</li>
+                    <li class="list-item">Partidos juntos</li>
+                    <li class="list-item">Risas tontas</li>
+                    <li class="list-item">Conversaciones profundas</li>
+                    <li class="list-item">Silencios cómodos</li>
+                    <li class="list-item">Momentos que aún no existen… pero ojalá podamos vivir</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pregunta final -->
+    <section id="question" class="final-question">
+        <h2>¿Te gustaría salir conmigo? 💚⚽</h2>
+        <p>Alba, esta pregunta no es solo un "sí" o un "no". Es el inicio de algo que podría ser muy especial, construido con paciencia, risas y momentos bonitos compartidos.</p>
+    </section>
+
+    <footer>
+        <p>Hecho con <span class="heart">❤️</span> para Alba</p>
+    </footer>
+
+    <script>
+        // Navegación suave y puntos de navegación
+        document.querySelectorAll('.dot').forEach(dot => {
+            dot.addEventListener('click', function() {
+                const sectionId = this.getAttribute('data-section');
+                const targetSection = document.getElementById(sectionId);
+                
+                window.scrollTo({
+                    top: targetSection.offsetTop - 20,
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Botón "Empieza aquí"
+        document.querySelector('.start-btn').addEventListener('click', function() {
+            document.getElementById('meet').scrollIntoView({ behavior: 'smooth' });
+        });
+        
+        // Actualizar puntos de navegación al hacer scroll
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section');
+            const navDots = document.querySelectorAll('.dot');
+            
+            let currentSection = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                
+                if (scrollY >= (sectionTop - 200)) {
+                    currentSection = section.getAttribute('id');
+                }
+            });
+            
+            navDots.forEach(dot => {
+                dot.classList.remove('active');
+                if (dot.getAttribute('data-section') === currentSection) {
+                    dot.classList.add('active');
+                }
+            });
+        });
+        
+        // Efecto de escritura para el título
+        const heroTitle = document.querySelector('.hero h1');
+        const originalText = heroTitle.textContent;
+        heroTitle.textContent = '';
+        
+        let i = 0;
+        function typeWriter() {
+            if (i < originalText.length) {
+                heroTitle.textContent += originalText.charAt(i);
+                i++;
+                setTimeout(typeWriter, 50);
+            }
+        }
+        
+        // Iniciar efecto de escritura cuando se carga la página
+        window.addEventListener('load', function() {
+            setTimeout(typeWriter, 500);
+        });
+        
+        // Efecto de aparición gradual para los bloques
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Aplicar efectos a los bloques de carta
+        document.querySelectorAll('.letter-block').forEach(block => {
+            block.style.opacity = '0';
+            block.style.transform = 'translateY(20px)';
+            block.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(block);
+        });
+        
+        // Aplicar efectos a las listas
+        document.querySelectorAll('.list-container').forEach(container => {
+            container.style.opacity = '0';
+            container.style.transform = 'translateY(20px)';
+            container.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(container);
+        });
+    </script>
+</body>
+</html>
